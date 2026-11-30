@@ -74,7 +74,8 @@ Today first video of the playlist is officially finished. I want to summarize wh
 
 First, I learned how to set up a virtual lab environment by running Kali Linux on VMware Workstation to prepare the necessary tools for penetration testing.
 
-Next, I learned effective note-taking techniques using KeepNote to document all actions, screenshots, and discovered vulnerabilities during a pentest for reporting.
+Next, I learned effective note-taking techniques using KeepNote to document all actions, screenshots, and discovered vulnerabilities during a pentest for 
+reporting.
 
 I learned how to efficiently navigate the Linux terminal and use essential command-line practices.
 
@@ -86,8 +87,8 @@ Finally, I learned practical approaches to real-world security vulnerabilities a
 
 Today is the anniversary of the death of Mustafa Kemal Atatürk, aka the father of the Turkish people.
 
-Today, I offer my deepest condolences to him and all his comrades. And I want to express my gratitude to them for the freedom they have given me and the Turkish youth.
-
+Today, I offer my deepest condolences to him and all his comrades. And I want to express my gratitude to them for the freedom they have given me and the 
+Turkish youth.
 -
 ------------------------------------------------------------------------------------------------------------------------------------------------------------
 11.11.2026
@@ -187,5 +188,12 @@ Specially for Cyber Security. Since I love Cyber Security this is not making me 
 I am so happy to coming back.
 
 Today reviewed what I learnt about Linux and python. Now I will continue to Python 101 playlist.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Summary Of November.
+
+November is ending, and I've reviewed what happened this month. I'm now using Linux in my daily life and consuming content produced by cybersecurity experts. 
+I may have learned a little in just one month, but it's quite challenging to juggle the school-gym-home cycle with such a broad field of technology. I need
+to maintain a high GPA, though. Luckily, I have some free time until the final exams. Overall,I'm very happy to have started this, and I believe that by
+building upon what I've learned over time, I can learn even faster and more effectively.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
 
