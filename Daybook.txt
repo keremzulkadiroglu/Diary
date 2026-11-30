@@ -188,6 +188,8 @@ Specially for Cyber Security. Since I love Cyber Security this is not making me 
 I am so happy to coming back.
 
 Today reviewed what I learnt about Linux and python. Now I will continue to Python 101 playlist.
+
+And I learned about boolean operators. Logic gates like and or not and how to use them in python.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
 Summary Of November.
 
