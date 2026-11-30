@@ -34,11 +34,6 @@ everything and misunderstand lots of things.
 I downloaded VirtualBox to learn Linux. I knew that I needed to learn Linux and its tools, but I didn't know which Linux distro I should learn.
 In the course, they are using Kali, so I installed that. I saw Kali on Mr. Robot, but I didn't know people are using it in real life :)
 ------------------------------------------------------------------------------------------------------------------------------------------------------------
-3.11.2026
-
-
-
-------------------------------------------------------------------------------------------------------------------------------------------------------------
 4.11.2026
 
 
@@ -56,11 +51,6 @@ learn something he/she needs to sacrifice from his/her comfort zone. I think thi
 and better.
 
 Today I just changed my OS. I hope I can get used to Linux.
-------------------------------------------------------------------------------------------------------------------------------------------------------------
-6.11.2026
-
-
--
 ------------------------------------------------------------------------------------------------------------------------------------------------------------
 7.11.2026
 
@@ -109,11 +99,6 @@ In this video Maverick teaches Python. Last year , when I did my graduation proj
 
 I always wanted to catch the Python. This is a perfect opportunity for me.
 ------------------------------------------------------------------------------------------------------------------------------------------------------------
-12.11.2026
-
-
--
-------------------------------------------------------------------------------------------------------------------------------------------------------------
 13.11.2026
 
 
@@ -128,11 +113,6 @@ Today I finished the python 101 course. Because I knew C language's fundamentals
 
 And I see Python language is a High-Level language. Another advantage for beginning.
 ------------------------------------------------------------------------------------------------------------------------------------------------------------
-15.11.2026
-
-
--
-------------------------------------------------------------------------------------------------------------------------------------------------------------
 16.11.2026
 
 
@@ -142,11 +122,6 @@ I have to take a short break because of my midterm exams. And I realized if I do
 
 
 Today I had 1 hour space. I found a Turkish source for python. I am reading and trying codes in my free time. ( https://python.yazbel.com/ ). 
-------------------------------------------------------------------------------------------------------------------------------------------------------------
-18.11.2026
-
-
--
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
 19.11.2026
 
@@ -193,3 +168,24 @@ MIDTERM BREAK
 
 MIDTERM BREAK
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
+28.11.2026
+
+
+MIDTERM BREAK
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+29.11.2026
+
+
+MIDTERM BREAK
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+30.11.2026
+
+
+Hello again , mid-term exams are finally done. I can not say that I like school and courses. I wish I could find more time for developing myself.
+Specially for Cyber Security. Since I love Cyber Security this is not making me feel bored. 
+
+I am so happy to coming back.
+
+Today reviewed what I learnt about Linux and python. Now I will continue to Python 101 playlist.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+
