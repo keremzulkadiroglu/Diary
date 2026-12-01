@@ -198,4 +198,7 @@ I may have learned a little in just one month, but it's quite challenging to jug
 to maintain a high GPA, though. Luckily, I have some free time until the final exams. Overall,I'm very happy to have started this, and I believe that by
 building upon what I've learned over time, I can learn even faster and more effectively.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
+1.12.2026
 
+
+I hope this month will be much busier and more productive. I'm continuing to learn Python. I learned how to create a simple port scanner.
