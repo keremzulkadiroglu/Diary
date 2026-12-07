@@ -3,7 +3,7 @@ Cyber Security 101 Daybook.
 
 Kerem Zülkadiroğlu
 
-I try to write without using translate as much as possible, and I very rarely ask for help. I just wanted to mention that.
+I try to write without using translate as much as possible,because English is my second language and I want to improve it.I very rarely ask for help.
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------
 1.11.2026
@@ -206,7 +206,7 @@ I hope this month will be much busier and more productive. I'm continuing to lea
 2.12.2026
 
 
-Today I learned how to open a localhost. I mirrored my videos in my laptop to TV in living room.
+Today I learned how to open a localhost. I mirrored my videos in my laptop to my TV in living room.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
 3.12.2026
 
@@ -216,3 +216,10 @@ Today I learned how to open a localhost. I mirrored my videos in my laptop to TV
 4.12.2026
 
 
+Episode 4 of zero to hero is done. I learned about OSINT (Open Source Intelligence), and I researched for OSINT tools.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+5.12.2026
+
+
+Today I met with scanning tools. Things are going fascinating for me.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
