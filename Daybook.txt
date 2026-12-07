@@ -89,7 +89,6 @@ Today is the anniversary of the death of Mustafa Kemal Atatürk, aka the father 
 
 Today, I offer my deepest condolences to him and all his comrades. And I want to express my gratitude to them for the freedom they have given me and the 
 Turkish youth.
--
 ------------------------------------------------------------------------------------------------------------------------------------------------------------
 11.11.2026
 
@@ -222,4 +221,15 @@ Today episode 4 of zero to hero is done. I learned about OSINT (Open Source Inte
 
 
 Today I met with scanning tools. Things are going fascinating for me now. (Nmap, Nessus, BurpSuite, etc.)
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+6.12.2026
+
+
+-
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+7.12.2026
+
+
+Today I learned about Enumeration. Enumeration is the process of extracting details such as usernames, shared folders, services, or network information from
+the target system. (Kioptrix & Hack The Box)
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
