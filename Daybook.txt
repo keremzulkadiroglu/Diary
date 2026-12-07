@@ -216,10 +216,10 @@ Today I learned how to open a localhost. I mirrored my videos in my laptop to my
 4.12.2026
 
 
-Episode 4 of zero to hero is done. I learned about OSINT (Open Source Intelligence), and I researched for OSINT tools.
+Today episode 4 of zero to hero is done. I learned about OSINT (Open Source Intelligence), and I researched for OSINT tools.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
 5.12.2026
 
 
-Today I met with scanning tools. Things are going fascinating for me.
+Today I met with scanning tools. Things are going fascinating for me now. (Nmap, Nessus, BurpSuite, etc.)
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
