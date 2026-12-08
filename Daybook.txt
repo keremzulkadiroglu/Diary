@@ -233,3 +233,9 @@ Today I met with scanning tools. Things are going fascinating for me now. (Nmap,
 Today I learned about Enumeration. Enumeration is the process of extracting details such as usernames, shared folders, services, or network information from
 the target system. (Kioptrix & Hack The Box)
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
+8.12.2026
+
+
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
