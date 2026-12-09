@@ -205,7 +205,7 @@ I hope this month will be much busier and more productive. I'm continuing to lea
 2.12.2026
 
 
-Today I learned how to open a localhost. I mirrored my videos in my laptop to my TV in living room.
+Today I learned how to open a localhost. I mirrored my videos in my laptop to my TV in living room. From now I will make a notebook for everything I learn.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
 3.12.2026
 
@@ -236,6 +236,6 @@ the target system. (Kioptrix & Hack The Box)
 8.12.2026
 
 
-
-
+Today I continued to Exploitation, Shells, and Some Credential Stuffing. I will not just read and pass these. I will search them one by one and I want to 
+learn their details.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
