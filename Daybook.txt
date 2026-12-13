@@ -195,4 +195,7 @@ learn their details.
 15.12.2026
 
 
+Today my little cousin shared an online Christmas personal quiz.In our family group, we had a competition to see who knew him best.I, of course, approached
+thesituation from the perspective of a cybersecurity professional.I opened a persist log in the network panel using devtools. I noticed activity in 
+"round?locale=tr"   as I progressed through the questions. When I opened it, I found the data `correct: true, false` and I won the competition by cheating :)
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
