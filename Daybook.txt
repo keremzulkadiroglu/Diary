@@ -128,15 +128,10 @@ Today I had 1 hour space. I found a Turkish source for python. I am reading and 
 
 Today I just studied for C programming. I am trying to improve my skills with 2-Dimensional Arrays & Functions.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
-20.11.2026
-
-
-MIDTERM BREAK
--------------------------------------------------------------------------------------------------------------------------------------------------------------
 21.11.2026
 
 
-Again, I studied for C programming 2 dimensional arrays and functions. For linux and python I have no time.
+Again, I studied for C programming 2 dimensional arrays and functions. And for linux and python I have no time.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
 22.11.2026
 -MIDTERM EXAMS BREAK
@@ -171,11 +166,6 @@ I hope this month will be much busier and more productive. I'm continuing to lea
 
 Today I learned how to open a localhost. I mirrored my videos in my laptop to my TV in living room. From now I will make a notebook for everything I learn.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
-3.12.2026
-
-
--
--------------------------------------------------------------------------------------------------------------------------------------------------------------
 4.12.2026
 
 
@@ -185,11 +175,6 @@ Today episode 4 of zero to hero is done. I learned about OSINT (Open Source Inte
 
 
 Today I met with scanning tools. Things are going fascinating for me now. (Nmap, Nessus, BurpSuite, etc.)
--------------------------------------------------------------------------------------------------------------------------------------------------------------
-6.12.2026
-
-
--
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
 7.12.2026
 
@@ -207,4 +192,7 @@ learn their details.
 - Türkiye Vacation
 14.12.2026
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
+15.12.2026
 
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
