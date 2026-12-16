@@ -202,5 +202,5 @@ thesituation from the perspective of a cybersecurity professional.I opened a per
 16.12.2026
 
 
-
+Today I searched how and why to use NMAP. It's free , really fast and working properly. 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
