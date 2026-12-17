@@ -204,3 +204,11 @@ thesituation from the perspective of a cybersecurity professional.I opened a per
 
 Today I searched how and why to use NMAP. It's free , really fast and working properly. 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
+17.12.2026
+
+
+Tomorrow I will attend to CIU Inter-University Hackathon 2026. This will be my first Hackathon experience. Because I couldn't find any teammates I will
+participate on my own. If organization don't let me join solo , I will try to join a team. I will do the challenge even if it will not get accepted officially.
+Because tomorrow my goal is to see what is going on in a Hackathon. And how things work. Maybe I meet with some people. This can be an opportunity to develop
+my social area and network. Today I just searched useful tools for Hackathon. And some guides of it. 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
