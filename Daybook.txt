@@ -212,3 +212,16 @@ participate on my own. If organization don't let me join solo , I will try to jo
 Because tomorrow my goal is to see what is going on in a Hackathon. And how things work. Maybe I meet with some people. This can be an opportunity to develop
 my social area and network. Today I just searched useful tools for Hackathon. And some guides of it. 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
+18.12.2026
+
+
+Today I attended the CIU Inter-University Hackathon 2026 ("Hack the Campus") at CIU Arena, and it was a really inspiring and engaging event
+The energy there was great, and seeing students brainstorm practical tech solutions for real campus sustainability problems was genuinely motivating
+Since I didn't have a teammate, I couldn't officially join on my own, but a team from my school happened to be one person short, so I jumped in to help 
+them out.We worked on their app called SOFRA, which tackles the first track—Sustainable Food Systems—by making affordable meals easier to find between classes 
+while cutting down on campus food waste Even though I wasn't competing under my own team, contributing to a working prototype and experiencing the hackathon
+atmosphere made it a great day.For my first hackathon experience, I gained valuable hands-on practice in collaborating under time pressure and turning an idea
+into a practical, user-focused prototype. It also boosted my confidence in contributing to a new team on the spot and showed me how real-world constraints 
+shape technical decisions.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+19.12.2026
