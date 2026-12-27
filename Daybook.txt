@@ -224,3 +224,8 @@ atmosphere made it a great day.For my first hackathon experience, I gained valua
 into a practical, user-focused prototype. It also boosted my confidence in contributing to a new team on the spot and showed me how real-world constraints 
 shape technical decisions.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
+27.12.2026
+
+
+After 9 days of focusing on my school I am back. I forgot how to use NMAP. So I found a tutorial for it. Today I will just learn deep NMAP.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
